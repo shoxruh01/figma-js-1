@@ -25,6 +25,11 @@
     border-radius: 4px;
 }
 
+.btn:active{
+    background-color: white;
+    color: #f6c343;
+}
+
 .btn--primary {
     background-color:  #ffca42;
     color: #000;
@@ -1116,10 +1121,23 @@
 
 @media (max-width: 992px) {
 
+    .hero__title{
+        width: 500px;
+        font-size: 30px;
+        text-align: center;
+        margin: auto;
+        margin-bottom: 20px;
+    }
+
     .hero__grid {
         grid-template-columns: 1fr;
         text-align: center;
         gap: 40px;
+    }
+
+    .hero__description{
+        width: 500px;
+        margin: auto;
     }
 
     .hero__stats {
