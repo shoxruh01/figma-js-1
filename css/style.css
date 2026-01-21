@@ -26,7 +26,7 @@
 }
 
 .btn--primary {
-    background-color: yellow;
+    background-color:  #ffca42;
     color: #000;
 }
 
@@ -185,9 +185,9 @@
 }
 
 .books__list {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    display: flex;
     gap: 40px;
+    margin-left: 100px;
 }
 
 
@@ -681,109 +681,7 @@
 
 
 
-.testimonial {
-    display: grid;
-    grid-template-columns: 1fr 1.5fr;
-    gap: 50px;
-    max-width: 1200px;
-    margin: 50px auto;
-    padding: 20px;
-    align-items: center;
-    background-color: white;
-}
 
-.testimonial__title {
-    font-size: 38px;
-    color: #1a2e5a;
-    line-height: 1.2;
-    font-weight: 700;
-}
-
-.testimonial__divider {
-    width: 55px;
-    height: 3px;
-    background-color: #ffcc00;
-    margin: 20px 0;
-}
-
-.testimonial__description {
-    color: #6d6d6d;
-    line-height: 1.7;
-    margin-bottom: 30px;
-}
-
-.testimonial__stars {
-    color: #ffcc00;
-    font-size: 22px;
-}
-
-.testimonial__rating-value {
-    font-weight: bold;
-    color: #1a2e5a;
-    margin-left: 8px;
-}
-
-.testimonial__rating-label {
-    margin-top: 5px;
-    color: #1a2e5a;
-    font-size: 14px;
-}
-
-
-.testimonial__cards {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 25px;
-}
-
-.review-card {
-    background-color: #1b3764;
-    color: #ffffff;
-    padding: 30px;
-    border-radius: 5px;
-}
-
-.review-card__header {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-bottom: 20px;
-}
-
-.review-card__avatar {
-    width: 60px;
-    height: 60px;
-    border-radius: 50%;
-    object-fit: cover;
-}
-
-.review-card__name {
-    font-size: 18px;
-    margin-bottom: 4px;
-}
-
-.review-card__stars {
-    color: #ffcc00;
-    font-size: 12px;
-}
-
-.review-card__title {
-    font-size: 20px;
-    margin-bottom: 15px;
-}
-
-.review-card__text {
-    font-size: 14px;
-    line-height: 1.6;
-    color: #e0e0e0;
-}
-
-.review-card--large {
-    grid-row: span 2;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
 
 
 
@@ -839,9 +737,6 @@
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
 }
 
-.article-card:hover {
-    transform: translateY(-5px);
-}
 
 .article-card__image-wrapper {
     height: 250px;
@@ -957,7 +852,6 @@
     cursor: pointer;
     font-size: 14px;
     font-weight: bold;
-    transition: background 0.3s ease;
 }
 
 .subscribe-form button:hover {
